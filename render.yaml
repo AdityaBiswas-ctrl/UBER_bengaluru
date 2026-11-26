@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: uber-bengaluru-api
+    runtime: python
+    plan: free
+    region: singapore
+    branch: main
+    buildCommand: python -m pip install -r backend/requirements.txt
+    startCommand: PYTHONPATH=. uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        value: sqlite:////opt/render/project/src/uber_clone_local.db
+      - key: KAFKA_ENABLED
+        value: "false"
+      - key: LLM_PROVIDER
+        value: local
+      - key: CORS_ORIGINS
+        value: https://uber-bengaluru-web.onrender.com
+
+  - type: web
+    name: uber-bengaluru-web
+    runtime: static
+    branch: main
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://uber-bengaluru-api.onrender.com
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
