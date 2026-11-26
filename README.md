@@ -22,8 +22,7 @@ This project connects those concerns in one runnable application:
 
 ## My contributions
 
-- Built the application as a connected full-stack product rather than a standalone prediction endpoint.
-- Implemented the rider, driver-simulation, and operations views with React, TypeScript, Leaflet, and Recharts.
+
 - Structured the backend as FastAPI route, schema, model, and service modules, with JWT-based authentication and role-aware application flows.
 - Implemented spatial-grid driver lookup with a min-heap for nearest-driver selection, a rolling demand window, and an explicit ride state machine.
 - Added a reusable pricing feature schema, XGBoost training and model comparison with MLflow, model feature attributions, and Evidently-based drift reporting.
