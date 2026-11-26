@@ -82,7 +82,7 @@ export function App() {
           <div>
             <h1 className="brand-title">Uber Bengaluru · Dynamic Pricing & Dispatch</h1>
             <p className="brand-sub">
-              FastAPI · MySQL · Kafka · XGBoost · MLflow · Evidently AI · GenAI Copilot
+              FastAPI · React · OpenStreetMap · XGBoost · MLflow · GenAI Copilot
             </p>
           </div>
         </div>

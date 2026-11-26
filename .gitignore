@@ -13,6 +13,8 @@ venv/
 mlruns/
 mlartifacts/
 ml_pipeline/data/raw/*.parquet
+ml_pipeline/data/processed/real_trips_cleaned.csv
+ml_pipeline/artifacts/latest_drift_report.html
 !ml_pipeline/data/raw/.gitkeep
 !ml_pipeline/data/processed/.gitkeep
 !ml_pipeline/artifacts/.gitkeep
@@ -20,6 +22,7 @@ ml_pipeline/data/raw/*.parquet
 # Frontend
 frontend/node_modules/
 frontend/dist/
+frontend/*.tsbuildinfo
 
 # Environment & IDE
 .env
