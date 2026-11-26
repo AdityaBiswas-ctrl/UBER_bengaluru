@@ -461,6 +461,16 @@ The Docker Compose file supplies service-to-service database, broker, and MLflow
 - The Compose setup is for local development and demonstration, not hardened production deployment.
 - The local Copilot mode uses deterministic application logic; using an external LLM provider requires your own API key and network access.
 
+## Resume-ready project summary
+
+**Uber Bengaluru — Real-Time Ride-Hailing & Dynamic Pricing Platform**
+
+*Python · FastAPI · React · TypeScript · Leaflet · Apache Kafka · XGBoost · MLflow · Evidently AI · Docker · GitHub Actions*
+
+- Built a full-stack Bengaluru ride-hailing demo with rider, driver-simulator, and MLOps dashboards; JWT authentication, live WebSocket updates, and spatial-grid/min-heap nearest-driver dispatch. **Live demo:** [uber-bengaluru-web.onrender.com](https://uber-bengaluru-web.onrender.com/).
+- Trained and compared four fare models using a 25,000-trip sample from the public NYC TLC Green Taxi January 2024 dataset. The served regularized XGBoost model achieved **MAE 1.0290, RMSE 3.0746, and R² 0.9314** on the held-out test split; the application calibrates estimates to simulated Bengaluru INR vehicle tiers.
+- Added Kafka event streaming with an in-memory fallback, MLflow experiment tracking, Evidently drift reports, and a local Docker Compose stack. GitHub Actions tests the backend against MySQL, builds the frontend, and builds both Docker images.
+
 ## Technology
 
 **Python · FastAPI · SQLAlchemy · SQLite/MySQL · JWT · Kafka · XGBoost · scikit-learn · MLflow · Evidently · React · TypeScript · Leaflet · Recharts · Nginx · Docker Compose · GitHub Actions**
