@@ -1,0 +1,21 @@
+{
+  "source": "nyc_tlc_green_2024-01",
+  "source_url": "https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-01.parquet",
+  "ingested_at_utc": "2026-11-26T16:25:59.054068+00:00",
+  "raw_rows": 56551,
+  "valid_rows_after_cleaning": 52122,
+  "saved_rows": 25000,
+  "features": [
+    "distance_km",
+    "duration_min",
+    "hour_of_day",
+    "day_of_week",
+    "is_weekend",
+    "is_peak_hour",
+    "zone_demand_index",
+    "supply_demand_ratio",
+    "weather_severity",
+    "is_airport_trip"
+  ],
+  "target": "fare_usd"
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# MLflow & large raw datasets
+mlruns/
+mlartifacts/
+ml_pipeline/data/raw/*.parquet
+!ml_pipeline/data/raw/.gitkeep
+!ml_pipeline/data/processed/.gitkeep
+!ml_pipeline/artifacts/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+*.log

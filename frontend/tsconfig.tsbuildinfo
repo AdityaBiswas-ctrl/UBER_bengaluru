@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/client.ts","./src/components/bengalurumap.tsx","./src/components/copilotpanel.tsx","./src/components/surgebreakdown.tsx","./src/types/index.ts","./src/views/driverview.tsx","./src/views/opsdashboardview.tsx","./src/views/riderview.tsx"],"version":"5.9.3"}

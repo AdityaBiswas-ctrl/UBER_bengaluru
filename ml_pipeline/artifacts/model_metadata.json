@@ -1,0 +1,91 @@
+{
+  "trained_at_utc": "2026-11-26T16:27:31.740851+00:00",
+  "experiment_name": "uber-clone-bengaluru-pricing",
+  "dataset_source": "nyc_tlc_green_2024-01",
+  "train_rows": 20000,
+  "test_rows": 5000,
+  "best_model": {
+    "run_name": "XGBoost Regularized",
+    "model_type": "XGBoost",
+    "mae": 1.029,
+    "rmse": 3.0746,
+    "r2": 0.9314,
+    "mape_pct": 5.63
+  },
+  "runs": [
+    {
+      "run_name": "Dummy Mean Baseline",
+      "model_type": "DummyRegressor",
+      "mae": 7.8062,
+      "rmse": 11.7425,
+      "r2": -0.0008,
+      "mape_pct": 55.64
+    },
+    {
+      "run_name": "Scikit-Learn Ridge",
+      "model_type": "Ridge",
+      "mae": 1.061,
+      "rmse": 3.186,
+      "r2": 0.9263,
+      "mape_pct": 6.03
+    },
+    {
+      "run_name": "XGBoost Standard",
+      "model_type": "XGBoost",
+      "mae": 1.0639,
+      "rmse": 3.2848,
+      "r2": 0.9217,
+      "mape_pct": 5.71
+    },
+    {
+      "run_name": "XGBoost Regularized",
+      "model_type": "XGBoost",
+      "mae": 1.029,
+      "rmse": 3.0746,
+      "r2": 0.9314,
+      "mape_pct": 5.63
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "distance_km",
+      "importance_pct": 70.33
+    },
+    {
+      "feature": "duration_min",
+      "importance_pct": 15.05
+    },
+    {
+      "feature": "weather_severity",
+      "importance_pct": 3.64
+    },
+    {
+      "feature": "is_weekend",
+      "importance_pct": 2.91
+    },
+    {
+      "feature": "day_of_week",
+      "importance_pct": 1.89
+    },
+    {
+      "feature": "is_peak_hour",
+      "importance_pct": 1.69
+    },
+    {
+      "feature": "hour_of_day",
+      "importance_pct": 1.33
+    },
+    {
+      "feature": "supply_demand_ratio",
+      "importance_pct": 1.19
+    },
+    {
+      "feature": "zone_demand_index",
+      "importance_pct": 1.0
+    },
+    {
+      "feature": "is_airport_trip",
+      "importance_pct": 0.98
+    }
+  ]
+}
